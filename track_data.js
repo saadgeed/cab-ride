@@ -1,0 +1,1 @@
+window.TRACK_DATA = {"fps": 10, "spacing": 1.0, "frames": 10674, "videos": ["track_even.mp4", "track_odd.mp4"], "stations": [{"name": "Station A", "from": 153.4, "to": 533.0}, {"name": "Station B", "from": 10157.3, "to": 10518.4}]};

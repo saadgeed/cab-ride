@@ -1,0 +1,9 @@
+# Videos are too large for a Git repository (100 MB limit per file): they ship in
+# dist/CabRide-files.bin, which goes on a GitHub release instead.
+*.mp4
+*.mkv
+dist/
+installer/build/
+tools/work/
+__pycache__/
+.claude/
