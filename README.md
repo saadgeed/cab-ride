@@ -4,6 +4,9 @@ A browser game that lets you drive along the track and stations of a recorded ca
 Your speed decides how fast the video's frames go by, so you can accelerate, brake, stop at a
 platform and reverse. A driver's desk with working instruments sits along the bottom.
 
+**[Download for Windows](https://github.com/saadgeed/cab-ride/releases/latest)**: get
+`CabRide-Setup.exe` (76 KB) from the latest release and run it.
+
 ## Install on Windows
 
 Run `CabRide-Setup.exe` and click **Install**. It downloads the game (about 160 MB) from GitHub.
